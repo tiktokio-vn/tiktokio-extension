@@ -1,0 +1,21 @@
+{
+  "extName": { "message": "TikTokio – Tải video TikTok không logo" },
+  "extDesc": { "message": "Tải video TikTok không logo, nhạc MP3, ảnh, story và video Douyin bằng TikTokio chỉ với 1 cú nhấp." },
+  "tagline": { "message": "Tải video TikTok không logo" },
+  "linkLabel": { "message": "Link TikTok hoặc Douyin" },
+  "linkPlaceholder": { "message": "Dán link video tại đây" },
+  "hintDetected": { "message": "Đã tự nhận link từ tab đang mở." },
+  "hintPaste": { "message": "Mở một video TikTok rồi bấm lại, hoặc dán link vào ô trên." },
+  "hintInvalid": { "message": "Link chưa đúng. Hãy dán link video TikTok hoặc Douyin." },
+  "tVideo": { "message": "Video" },
+  "tMp3": { "message": "Nhạc MP3" },
+  "tPhoto": { "message": "Ảnh" },
+  "tStory": { "message": "Story" },
+  "tDouyin": { "message": "Douyin" },
+  "download": { "message": "Tải xuống" },
+  "guide": { "message": "Hướng dẫn" },
+  "menuLink": { "message": "Tải video này bằng TikTokio" },
+  "menuPage": { "message": "Tải video đang xem bằng TikTokio" },
+  "floatLabel": { "message": "Tải bằng TikTokio" },
+  "floatTitle": { "message": "Tải video này không logo bằng TikTokio" }
+}
