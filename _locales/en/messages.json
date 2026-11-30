@@ -1,0 +1,21 @@
+{
+  "extName": { "message": "TikTokio – TikTok Video Downloader (No Watermark)" },
+  "extDesc": { "message": "Download TikTok videos without watermark, MP3 music, photos, stories and Douyin videos with TikTokio in one click." },
+  "tagline": { "message": "TikTok downloader without watermark" },
+  "linkLabel": { "message": "TikTok or Douyin link" },
+  "linkPlaceholder": { "message": "Paste a video link here" },
+  "hintDetected": { "message": "Link detected from the current tab." },
+  "hintPaste": { "message": "Open a TikTok video and click again, or paste a link above." },
+  "hintInvalid": { "message": "That link doesn't look right. Paste a TikTok or Douyin video link." },
+  "tVideo": { "message": "Video" },
+  "tMp3": { "message": "MP3" },
+  "tPhoto": { "message": "Photos" },
+  "tStory": { "message": "Story" },
+  "tDouyin": { "message": "Douyin" },
+  "download": { "message": "Download" },
+  "guide": { "message": "How-to guides" },
+  "menuLink": { "message": "Download this video with TikTokio" },
+  "menuPage": { "message": "Download the current video with TikTokio" },
+  "floatLabel": { "message": "Download with TikTokio" },
+  "floatTitle": { "message": "Download this video without watermark with TikTokio" }
+}
