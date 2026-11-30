@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extName__",
+  "short_name": "TikTokio",
+  "description": "__MSG_extDesc__",
+  "version": "1.0.0",
+  "default_locale": "vi",
+  "homepage_url": "https://tiktokio.vn/",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "__MSG_extName__",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["activeTab", "contextMenus"],
+  "content_scripts": [
+    {
+      "matches": ["https://*.tiktok.com/*", "https://*.douyin.com/*"],
+      "js": ["tiktok-button.js"],
+      "css": ["tiktok-button.css"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://tiktokio.vn/*"],
+      "js": ["autofill.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
