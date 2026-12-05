@@ -16,7 +16,10 @@ The extension opens https://tiktokio.vn with the link of the video you chose. Th
 
 ## Install
 
-- Chrome Web Store / Edge Add-ons / Firefox Add-ons: links coming after review
+- Chrome Web Store: https://chromewebstore.google.com/detail/gpbffdgecenppldabeolbjipohjpipkk
+- Firefox Add-ons: https://addons.mozilla.org/addon/tiktokio/
+- Microsoft Edge Add-ons: https://microsoftedge.microsoft.com/addons/detail/iddjmoheahopolbhfddlgnbjiedaaeoa
+- Cốc Cốc, Brave, Opera: install from the Chrome Web Store link above
 - Manual: download this repo, open `chrome://extensions`, turn on Developer mode, click "Load unpacked" and pick the folder
 
 ## Tiếng Việt
